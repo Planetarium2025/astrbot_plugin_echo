@@ -1,0 +1,64 @@
+{
+  "echo_enabled": {
+    "description": "是否启用复读机功能",
+    "type": "bool",
+    "default": false
+  },
+  "echo_mode": {
+    "description": "复读触发模式：duplicate=多人同句 / keyword=关键词 / both=两者皆可",
+    "type": "string",
+    "default": "duplicate",
+    "options": [
+      "duplicate",
+      "keyword",
+      "both"
+    ]
+  },
+  "echo_keywords": {
+    "description": "keyword 模式触发的关键词列表（消息包含任一即触发）",
+    "type": "list",
+    "default": []
+  },
+  "echo_duplicate_threshold": {
+    "description": "duplicate 模式触发人数：相同消息被多少个不同人发送后复读",
+    "type": "int",
+    "default": 3,
+    "hint": "最小 2"
+  },
+  "echo_window_seconds": {
+    "description": "duplicate 模式的统计时间窗（秒）",
+    "type": "int",
+    "default": 20
+  },
+  "echo_repeat_count": {
+    "description": "一次触发连续复读的次数",
+    "type": "int",
+    "default": 1,
+    "hint": "复读次数；>1 时按发送间隔逐条发出"
+  },
+  "echo_cooldown_seconds": {
+    "description": "同一会话两次复读的最小冷却间隔（秒）",
+    "type": "int",
+    "default": 60
+  },
+  "echo_send_delay_seconds": {
+    "description": "复读多条之间的发送间隔（秒）",
+    "type": "float",
+    "default": 0.6
+  },
+  "echo_ignore_command_messages": {
+    "description": "是否忽略以 / 开头的指令消息（不参与也不触发复读）",
+    "type": "bool",
+    "default": true
+  },
+  "echo_only_group": {
+    "description": "是否仅在群聊触发（私聊不触发）",
+    "type": "bool",
+    "default": true
+  },
+  "echo_block_llm": {
+    "description": "触发复读后是否阻止后续 LLM 处理该消息",
+    "type": "bool",
+    "default": false
+  }
+}
