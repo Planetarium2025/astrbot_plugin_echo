@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="180" alt="astrbot_plugin_echo"></p>
+
 # 复读机 astrbot_plugin_echo
 
 让机器人像群成员一样复读：多人说了同一句话时跟着说一遍，或命中关键词时复读。复读内容原样直发，不经过任何文风改写。
