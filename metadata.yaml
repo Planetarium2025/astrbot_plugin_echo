@@ -4,7 +4,8 @@ display_name: 复读机
 short_desc: 多人同句或命中关键词时原样复读，不套文风
 desc: |
   复读机插件。duplicate 模式下时间窗内达到指定人数发送相同消息即复读；keyword 模式下命中关键词即复读。复读通过 context.send_message 直发，保持原样。无依赖，可独立运行。
-author: 秉烛
+author: 秉烛
+repo: https://github.com/Planetarium2025/astrbot_plugin_echo
 version: 1.0.0
 support_platforms:
   - aiocqhttp
